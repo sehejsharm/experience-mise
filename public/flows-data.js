@@ -17,107 +17,222 @@ window.MISE_CONTACT_HREF = "mailto:hello@misehotel.com";
 
 window.MISE_FLOWS = [
   {
-    id: "author",
-    portal: "Author",
-    title: "Write the standard once",
-    summary: "The author writes the standard the way the hotel already works: who it’s for, how long it should take, and every step in plain words. Then one exact version is published.",
-    screens: [
-      { src: "screens/steps/author-01.jpg", viewport: "desktop",
-        title: "Start a new SOP",
-        caption: "Every SOP the hotel runs, drafts and published, in one library.",
-        hotspot: { x: 82.8, y: 26.8, w: 13.5, h: 6.5 }, action: "Create SOP" },
-      { src: "screens/steps/author-02.jpg", viewport: "desktop",
-        title: "Set the essentials",
-        caption: "Name it, give it a code, say who it’s for and how long it should take.",
-        hotspot: { x: 34.8, y: 61.3, w: 19.7, h: 7.6 }, action: "Fill in the essentials" },
-      { src: "screens/steps/author-03.jpg", viewport: "desktop",
-        title: "Write the steps",
-        caption: "Plain words. What to do, when to stop, what a good finish looks like.",
-        hotspot: { x: 36.3, y: 26.7, w: 57.2, h: 15.8 }, action: "Write the step" },
-      { src: "screens/steps/author-04.jpg", viewport: "desktop",
-        title: "Save the draft",
-        caption: "Saved as a draft. Nothing reaches the floor until it’s published.",
-        hotspot: { x: 84.2, y: 88.3, w: 10.7, h: 6.5 }, action: "Publish" },
-      { src: "screens/steps/author-05.jpg", viewport: "desktop",
-        title: "Confirm the publish",
-        caption: "One last look: which SOP, who it reaches, and what’s new.",
-        hotspot: { x: 38.5, y: 66.3, w: 19.3, h: 6.5 }, action: "Publish this version" },
-      { src: "screens/steps/author-06.jpg", viewport: "desktop",
-        title: "Published",
-        caption: "Published. Every manager now reviews this exact version before assigning it.",
-        hotspot: { x: 72.9, y: 78.6, w: 22, h: 6.3 }, action: "Read the published SOP" }
+    "id": "author",
+    "portal": "HOD",
+    "title": "Write the standard once",
+    "summary": "The head of department writes an ATM (Assigned Task Module), saves it as a draft and publishes it.",
+    "screens": [
+      {
+        "src": "screens/steps/author-01.jpg",
+        "viewport": "desktop",
+        "title": "My ATMs",
+        "caption": "Every draft and published ATM, with a live preview of what line staff will see.",
+        "hotspot": {
+          "x": 60,
+          "y": 13,
+          "w": 10,
+          "h": 6
+        },
+        "action": "Create ATM"
+      },
+      {
+        "src": "screens/steps/author-02.jpg",
+        "viewport": "desktop",
+        "title": "ATM essentials",
+        "caption": "Title, code, who it is for, language and the time target.",
+        "hotspot": {
+          "x": 59,
+          "y": 92,
+          "w": 10,
+          "h": 6
+        },
+        "action": "Save draft"
+      },
+      {
+        "src": "screens/steps/author-03.jpg",
+        "viewport": "desktop",
+        "title": "Write the steps",
+        "caption": "Plain words: what to do, guest-care detail, a check or a photo. The preview updates as you type.",
+        "hotspot": {
+          "x": 26,
+          "y": 75,
+          "w": 42,
+          "h": 6
+        },
+        "action": "Add a step"
+      },
+      {
+        "src": "screens/steps/author-04.jpg",
+        "viewport": "desktop",
+        "title": "Save the draft",
+        "caption": "Every step filled in, then save. Nothing reaches line staff until it is published.",
+        "hotspot": {
+          "x": 59,
+          "y": 85,
+          "w": 10,
+          "h": 6
+        },
+        "action": "Save draft"
+      },
+      {
+        "src": "screens/steps/author-05.jpg",
+        "viewport": "desktop",
+        "title": "Published",
+        "caption": "The ATM is live as version 1.0. Work already assigned keeps the version it started on.",
+        "hotspot": {
+          "x": 60.5,
+          "y": 41,
+          "w": 8,
+          "h": 4
+        },
+        "action": "Current version"
+      }
     ]
   },
   {
-    id: "manager",
-    portal: "Manager",
-    title: "Review it, then send it to the floor",
-    summary: "The manager reads the new standard, marks it reviewed for their team, and gives a room to one named person with a start and a finish time.",
-    screens: [
-      { src: "screens/steps/manager-01.jpg", viewport: "desktop",
-        title: "See what’s waiting",
-        caption: "New SOPs wait here, marked To review, until the manager has read them.",
-        hotspot: { x: 35.1, y: 58.7, w: 59.2, h: 8.1 }, action: "Open the new SOP" },
-      { src: "screens/steps/manager-02.jpg", viewport: "desktop",
-        title: "Review the standard",
-        caption: "Read every step and see exactly what employees will see on their phone.",
-        hotspot: { x: 4.1, y: 90, w: 54.6, h: 6.3 }, action: "Mark as reviewed" },
-      { src: "screens/steps/manager-03.jpg", viewport: "desktop",
-        title: "Reviewed for the team",
-        caption: "Reviewed. Nobody works from a version their manager hasn’t read.",
-        hotspot: { x: 4.1, y: 90, w: 54.6, h: 6.3 }, action: "Assign this SOP" },
-      { src: "screens/steps/manager-04.jpg", viewport: "desktop",
-        title: "Assign the next room",
-        caption: "Pick the shift and the reviewed SOP. One owner per room.",
-        hotspot: { x: 34.8, y: 78.7, w: 60, h: 13.5 }, action: "Use this SOP" },
-      { src: "screens/steps/manager-05.jpg", viewport: "desktop",
-        title: "Choose the staff member",
-        caption: "Only staff rostered for this shift and job, with their check-in status.",
-        hotspot: { x: 17.5, y: 44.3, w: 32, h: 17.6 }, action: "Choose Joseph" },
-      { src: "screens/steps/manager-06.jpg", viewport: "desktop",
-        title: "Set the room and time slot",
-        caption: "The person, the room, and a finish time taken from the SOP’s own target.",
-        hotspot: { x: 34.7, y: 93.8, w: 24.9, h: 6.2 }, action: "Assign Room 104 to Joseph" },
-      { src: "screens/steps/manager-07.jpg", viewport: "desktop",
-        title: "Room assigned",
-        caption: "Assigned. Joseph’s next slot is ready for another room.",
-        hotspot: { x: 34.7, y: 43.1, w: 60.1, h: 5.3 }, action: "the confirmation" }
+    "id": "manager",
+    "portal": "Team leader",
+    "title": "Review it, then send it to the floor",
+    "summary": "The team leader reads the published ATM, marks it reviewed and assigns a room against that exact version.",
+    "screens": [
+      {
+        "src": "screens/steps/manager-01.jpg",
+        "viewport": "desktop",
+        "title": "Line staff ATMs",
+        "caption": "Published ATMs waiting for the team leader's review.",
+        "hotspot": {
+          "x": 26,
+          "y": 48,
+          "w": 70,
+          "h": 7
+        },
+        "action": "Open Turndown service"
+      },
+      {
+        "src": "screens/steps/manager-02.jpg",
+        "viewport": "desktop",
+        "title": "Review the ATM",
+        "caption": "Every step as line staff will see it. Comments are optional.",
+        "hotspot": {
+          "x": 12.5,
+          "y": 91,
+          "w": 48,
+          "h": 5.5
+        },
+        "action": "Mark as reviewed"
+      },
+      {
+        "src": "screens/steps/manager-03.jpg",
+        "viewport": "desktop",
+        "title": "Assign the next room",
+        "caption": "Reviewed ATM, staff member, room and the next free time slot, in hotel time.",
+        "hotspot": {
+          "x": 25.5,
+          "y": 71,
+          "w": 22,
+          "h": 10
+        },
+        "action": "Choose the staff member"
+      },
+      {
+        "src": "screens/steps/manager-04.jpg",
+        "viewport": "desktop",
+        "title": "Confirm the details",
+        "caption": "Start and finish are worked out from the ATM's time target.",
+        "hotspot": {
+          "x": 25.5,
+          "y": 89,
+          "w": 18.5,
+          "h": 6.5
+        },
+        "action": "Assign Room 102 to Joseph"
+      },
+      {
+        "src": "screens/steps/manager-05.jpg",
+        "viewport": "desktop",
+        "title": "Room assigned",
+        "caption": "Assigned, and visible in who is doing what across the shift.",
+        "hotspot": {
+          "x": 24.5,
+          "y": 2,
+          "w": 48,
+          "h": 13
+        },
+        "action": "Done"
+      }
     ]
   },
   {
-    id: "employee",
-    portal: "Employee",
-    title: "Do the work, step by step",
-    summary: "The room lands on the employee’s phone with its time slot. They check in, start it, tick each step as it’s done, and send it to the manager for a check.",
-    screens: [
-      { src: "screens/steps/employee-01.jpg", viewport: "mobile",
-        title: "Check in",
-        caption: "The shift, the next room and its time target, right on the phone.",
-        hotspot: { x: 61.8, y: 24, w: 34.2, h: 7 }, action: "Check in" },
-      { src: "screens/steps/employee-02.jpg", viewport: "mobile",
-        title: "Checked in",
-        caption: "Checked in. The next room is at the top.",
-        hotspot: { x: 10.2, y: 71.1, w: 79.6, h: 8.1 }, action: "Open room" },
-      { src: "screens/steps/employee-03.jpg", viewport: "mobile",
-        title: "Open the room",
-        caption: "The exact steps the author wrote, in the same order.",
-        hotspot: { x: 4, y: 34, w: 92, h: 7.9 }, action: "Start room task" },
-      { src: "screens/steps/employee-04.jpg", viewport: "mobile",
-        title: "Task started",
-        caption: "The clock is running and the room is in progress.",
-        hotspot: { x: 1.7, y: 76.2, w: 94.5, h: 5.1 }, action: "Tick the first step" },
-      { src: "screens/steps/employee-05.jpg", viewport: "mobile",
-        title: "Work the steps",
-        caption: "Tick each step as it’s done. Progress saves on the phone, even offline.",
-        hotspot: { x: 3, y: 14, w: 94, h: 54 }, action: "Tick each step" },
-      { src: "screens/steps/employee-06.jpg", viewport: "mobile",
-        title: "All steps done",
-        caption: "Every step ticked. Save the final check and it goes to the manager.",
-        hotspot: { x: 4, y: 73.6, w: 92, h: 7.9 }, action: "Save the final room check" },
-      { src: "screens/steps/employee-07.jpg", viewport: "mobile",
-        title: "With the manager",
-        caption: "Sent for an independent check. The work is on record.",
-        hotspot: { x: 4, y: 71.7, w: 92, h: 7.6 }, action: "the confirmation" }
+    "id": "employee",
+    "portal": "Line staff",
+    "title": "Do the work, step by step",
+    "summary": "Line staff check in, open the room, tick every step and send it to the team leader for a check.",
+    "screens": [
+      {
+        "src": "screens/steps/employee-01.jpg",
+        "viewport": "mobile",
+        "title": "Check in",
+        "caption": "Today's shift, and the next room to do.",
+        "hotspot": {
+          "x": 62,
+          "y": 18.5,
+          "w": 34,
+          "h": 6
+        },
+        "action": "Check in"
+      },
+      {
+        "src": "screens/steps/employee-02.jpg",
+        "viewport": "mobile",
+        "title": "Open the room",
+        "caption": "The ATM's steps, with Report issue always one tap away.",
+        "hotspot": {
+          "x": 6,
+          "y": 9.5,
+          "w": 88,
+          "h": 7
+        },
+        "action": "Start room task"
+      },
+      {
+        "src": "screens/steps/employee-03.jpg",
+        "viewport": "mobile",
+        "title": "Work the steps",
+        "caption": "Tick each step as it is done.",
+        "hotspot": {
+          "x": 87,
+          "y": 22.5,
+          "w": 8,
+          "h": 4.5
+        },
+        "action": "Tick step 1"
+      },
+      {
+        "src": "screens/steps/employee-04.jpg",
+        "viewport": "mobile",
+        "title": "All steps done",
+        "caption": "Every step ticked. Save the final room check.",
+        "hotspot": {
+          "x": 5,
+          "y": 72.5,
+          "w": 89,
+          "h": 6
+        },
+        "action": "Save the final room check"
+      },
+      {
+        "src": "screens/steps/employee-05.jpg",
+        "viewport": "mobile",
+        "title": "Sent for checking",
+        "caption": "The room goes to the team leader to check.",
+        "hotspot": {
+          "x": 4,
+          "y": 11,
+          "w": 90,
+          "h": 12
+        },
+        "action": "Done"
+      }
     ]
   }
 ];
