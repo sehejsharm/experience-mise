@@ -1,6 +1,6 @@
 # Mise — experiential site
 
-Static single page (plain HTML/CSS/JS, no build). Deploy as-is on Vercel or Cloudflare Pages (framework: none, output dir: `public`).
+Static single page (plain HTML/CSS/JS, no build). Cloudflare Workers serves `public/` as it is (`wrangler.jsonc`).
 
 - Screenshot journey: edit `journey-data.js` only. `src: null` shows a "Coming soon" placeholder; a missing file shows "Screenshot pending".
 - Site lives in `public/`; images in `public/screens/` (filenames provisional — see `journey-data.js`).
